@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://y-owen-books-hub--YOwen-Books.replit.app/sitemap.xml
